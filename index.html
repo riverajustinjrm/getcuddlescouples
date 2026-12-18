@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cuddles – Couple Games &amp; Widget | Feel close, even miles apart</title>
+<meta name="description" content="Cuddles is the couples app that puts you on each other's home screen: send drawings to their widget, count your days together, play games and raise a pet together. Free on iPhone and Android.">
+<link rel="canonical" href="https://getcuddlescouples.com/">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<meta property="og:title" content="Cuddles – feel close, even miles apart">
+<meta property="og:description" content="Send drawings to their home screen, count your days together, play games and raise a pet together.">
+<meta property="og:image" content="https://getcuddlescouples.com/img/og.jpg">
+<meta property="og:url" content="https://getcuddlescouples.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6840021019">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Cuddles: Couple Games & Widget","operatingSystem":"iOS, Android","applicationCategory":"LifestyleApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"8"}}
+</script>
+<style>
+:root{--plum:#4f1640;--plum2:#7a3567;--pink:#e8478f;--pink2:#f472b6;--blush:#fce4ec;--cream:#fff8fb;--ink:#3a1830;--muted:#7d5a71;--r:28px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Nunito,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;color:var(--plum);line-height:1.08;letter-spacing:-.01em}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+.eyebrow{font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--pink)}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(255,248,251,.86);backdrop-filter:blur(12px);border-bottom:1px solid #f6d5e3}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Fraunces,serif;font-weight:800;font-size:1.35rem;color:var(--plum);text-decoration:none}
+.logo img{width:36px;height:36px;border-radius:10px}
+.navlinks{display:flex;gap:28px;align-items:center;font-weight:700;color:var(--muted)}
+.navlinks a{text-decoration:none}
+.navlinks a:hover{color:var(--pink)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--plum);color:#fff;text-decoration:none;font-weight:800;padding:12px 20px;border-radius:999px;transition:transform .15s,box-shadow .15s;box-shadow:0 6px 18px rgba(79,22,64,.22)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(79,22,64,.3)}
+.btn.pink{background:var(--pink)}
+.btn svg{width:22px;height:22px;fill:currentColor}
+.store{padding:12px 22px 12px 18px;border-radius:16px;line-height:1.1;text-align:left}
+.store small{display:block;font-size:.7rem;font-weight:700;opacity:.8}
+.store b{font-size:1.1rem}
+/* hero */
+.hero{background:linear-gradient(160deg,#fbe3f0 0%,#fde9f1 45%,#fff3ea 100%);overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:72px 0 64px}
+.hero h1{font-size:clamp(2.6rem,6vw,4.6rem);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--pink)}
+.hero p.lead{font-size:1.2rem;color:var(--muted);margin:20px 0 30px;max-width:520px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.proof{display:flex;align-items:center;gap:14px;margin-top:26px;font-weight:700;color:var(--muted);font-size:.95rem}
+.stars{color:#f5a623;letter-spacing:2px;font-size:1.1rem}
+.hero-art{position:relative;justify-self:center}
+.hero-art .phone{width:min(360px,80vw);filter:drop-shadow(0 30px 50px rgba(79,22,64,.25));border-radius:40px}
+.sticker{position:absolute;background:#fff;border-radius:18px;padding:10px 14px;font-weight:800;font-size:.9rem;box-shadow:0 12px 30px rgba(79,22,64,.16);display:flex;align-items:center;gap:8px;white-space:nowrap}
+.s1{top:14%;left:-30%;transform:rotate(-5deg)}
+.s2{bottom:18%;right:-24%;transform:rotate(4deg)}
+.dog{position:absolute;width:150px;bottom:-10px;left:-26%;transform:rotate(-6deg)}
+.float{animation:float 5s ease-in-out infinite}
+@keyframes float{50%{translate:0 -8px}}
+/* strip */
+.strip{background:var(--plum);color:#fff}
+.strip .wrap{display:flex;justify-content:space-around;flex-wrap:wrap;gap:16px;padding:20px 0;font-weight:800}
+.strip span{opacity:.95}
+/* sections */
+section{padding:96px 0}
+.center{text-align:center;max-width:720px;margin:0 auto 56px}
+.center h2{font-size:clamp(2rem,4.2vw,3.1rem);margin:10px 0 14px}
+.center p{color:var(--muted);font-size:1.12rem}
+.problem{background:#fff}
+.pains{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pain{background:var(--blush);border-radius:var(--r);padding:28px}
+.pain .em{font-size:2rem}
+.pain h3{font-size:1.3rem;margin:10px 0 6px}
+.pain p{color:var(--muted)}
+/* features */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-bottom:96px}
+.feature:last-child{margin-bottom:0}
+.feature.flip .fimg{order:2}
+.fimg{background:var(--blush);border-radius:40px;padding:36px 36px 0;display:flex;justify-content:center;overflow:hidden}
+.fimg img{width:min(320px,100%)}
+.ftext h3{font-size:clamp(1.8rem,3.4vw,2.6rem);margin:10px 0 16px}
+.ftext p{color:var(--muted);font-size:1.12rem;margin-bottom:18px}
+.ticks{list-style:none;display:grid;gap:10px}
+.ticks li{display:flex;gap:10px;font-weight:700}
+.ticks li::before{content:"♥";color:var(--pink)}
+/* more grid */
+.more{background:#fff}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.chip{border:1.5px solid #f6d5e3;border-radius:22px;padding:22px;background:var(--cream)}
+.chip b{display:block;font-size:1.05rem;color:var(--plum);margin:6px 0 4px}
+.chip span{color:var(--muted);font-size:.95rem}
+.chip .em{font-size:1.6rem}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
+.step{background:#fff;border-radius:var(--r);padding:30px;position:relative;box-shadow:0 10px 30px rgba(79,22,64,.06)}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--pink);color:#fff;font-weight:800;font-size:1.2rem;margin-bottom:16px}
+.step h3{font-size:1.3rem;margin-bottom:6px}
+.step p{color:var(--muted)}
+/* reviews */
+.reviews{background:linear-gradient(180deg,#fff 0%,#fde9f1 100%)}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rev{background:#fff;border-radius:var(--r);padding:28px;box-shadow:0 10px 30px rgba(79,22,64,.07)}
+.rev h3{font-size:1.15rem;margin:8px 0}
+.rev p{color:var(--muted)}
+.rev .who{margin-top:14px;font-weight:800;font-size:.9rem;color:var(--plum2)}
+/* pricing */
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:880px;margin:0 auto}
+.plan{background:#fff;border-radius:var(--r);padding:34px;border:1.5px solid #f6d5e3}
+.plan.hot{background:var(--plum);color:#fff;border-color:var(--plum);position:relative}
+.plan.hot h3,.plan.hot .price{color:#fff}
+.plan .tag{position:absolute;top:-14px;right:26px;background:var(--pink);color:#fff;font-weight:800;font-size:.8rem;padding:6px 12px;border-radius:999px}
+.plan h3{font-size:1.5rem}
+.price{font-family:Fraunces,serif;font-weight:800;font-size:2.4rem;color:var(--plum);margin:8px 0 2px}
+.plan .sub{opacity:.75;font-weight:700;margin-bottom:18px}
+.plan ul{list-style:none;display:grid;gap:9px;margin-bottom:26px}
+.plan li::before{content:"✓  ";font-weight:800;color:var(--pink)}
+.plan.hot li::before{color:var(--pink2)}
+.plan.hot .btn{background:#fff;color:var(--plum)}
+.fine{text-align:center;color:var(--muted);font-size:.85rem;margin-top:20px}
+/* faq */
+.faq{max-width:780px;margin:0 auto}
+details{background:#fff;border-radius:20px;padding:20px 24px;margin-bottom:12px;border:1.5px solid #f6d5e3}
+summary{font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;color:var(--plum)}
+summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--pink)}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin-top:10px}
+/* final */
+.final{background:var(--plum);color:#fff;text-align:center;position:relative;overflow:hidden}
+.final h2{color:#fff;font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:14px}
+.final p{opacity:.85;font-size:1.15rem;margin-bottom:30px}
+.final .ctas{justify-content:center}
+.final .btn{background:#fff;color:var(--plum)}
+.final img.m{width:130px;margin:0 auto 18px}
+footer{background:#3b0f30;color:#e9cfe0;padding:36px 0;font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+footer a{text-decoration:none;margin-left:20px}
+footer a:hover{color:#fff}
+/* mobile sticky cta */
+.mcta{display:none}
+@media (max-width:900px){
+  .navlinks a:not(.btn){display:none}
+  .hero .wrap{grid-template-columns:1fr;padding:44px 0 40px;text-align:center}
+  .hero p.lead{margin-left:auto;margin-right:auto}
+  .ctas,.proof{justify-content:center}
+  .s1{left:-12%}.s2{right:-10%}.dog{left:-14%;width:110px}
+  .pains,.steps,.revs,.plans{grid-template-columns:1fr}
+  .chips{grid-template-columns:1fr 1fr}
+  .feature{grid-template-columns:1fr;gap:28px;margin-bottom:72px}
+  .feature.flip .fimg{order:0}
+  section{padding:68px 0}
+  .mcta{display:flex;position:fixed;bottom:12px;left:12px;right:12px;z-index:30;justify-content:center;border-radius:18px;padding:15px}
+  footer{padding-bottom:90px}
+  footer a{margin:0 16px 0 0}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#"><img src="img/icon.png" alt="">Cuddles</a>
+    <div class="navlinks">
+      <a href="#features">Features</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn pink dl" href="#download">Get Cuddles free</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">The couples app for your home screen</div>
+      <h1 style="margin-top:14px">Feel close,<br><em>even miles apart.</em></h1>
+      <p class="lead">Send a doodle and it lands right on their home screen. Count your days together, play games, answer a daily question and raise a puppy, all as a pair.</p>
+      <div class="ctas" id="download">
+        <a class="btn store" href="https://apps.apple.com/app/cuddles-couple-games-widget/id6840021019" data-store="ios">
+          <svg viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.9-3-.8-1.6 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.7zM14.2 5.6c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg>
+          <span><small>Download on the</small><b>App Store</b></span></a>
+        <a class="btn store" href="https://play.google.com/store/apps/details?id=com.aireducation.cuddles" data-store="android">
+          <svg viewBox="0 0 24 24"><path d="M3.6 2.3c-.3.3-.4.7-.4 1.2v17c0 .5.1.9.4 1.2l9.5-9.7-9.5-9.7zm10.6 10.8 2.8 2.8-11.6 6.6c-.4.2-.8.3-1.1.2l9.9-9.6zm0-2.2L4.3 1.3c.3-.1.7 0 1.1.2L17 8.1l-2.8 2.8zm4.1-1.9 3 1.7c.9.5.9 1.9 0 2.4l-3 1.7-3-3 3-2.8z"/></svg>
+          <span><small>Get it on</small><b>Google Play</b></span></a>
+      </div>
+      <div class="proof"><span class="stars">★★★★★</span> 5.0 on the App Store · Free to try</div>
+    </div>
+    <div class="hero-art">
+      <img class="phone" src="img/shot2.webp" alt="Cuddles home screen widgets showing a hand-drawn 'I love you' doodle and a 412 days together counter" width="560" height="906">
+      <div class="sticker s1 float">💌 New drawing from Bae</div>
+      <div class="sticker s2 float" style="animation-delay:1.2s">❤️ Together for 412 days</div>
+      <img class="dog float" style="animation-delay:.6s" src="img/mascot-cutout.webp" alt="Cuddles the puppy mascot">
+    </div>
+  </div>
+</header>
+
+<div class="strip"><div class="wrap">
+  <span>✏️ Live doodles on their home screen</span><span>📆 Days-together widgets</span><span>🎲 10+ couple games</span><span>🐶 A pet you raise together</span>
+</div></div>
+
+<section class="problem">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">Sound familiar?</div>
+      <h2>Texting isn't the same as being there</h2>
+      <p>Whether you're across town or across the world, the little moments get lost between "good morning" and "goodnight."</p>
+    </div>
+    <div class="pains">
+      <div class="pain"><div class="em">📱</div><h3>Chats get buried</h3><p>Your sweetest messages vanish under group chats and notifications.</p></div>
+      <div class="pain"><div class="em">🌙</div><h3>Different schedules</h3><p>Time zones and long shifts mean you're rarely free at the same time.</p></div>
+      <div class="pain"><div class="em">🔁</div><h3>Same old calls</h3><p>"How was your day?" again. You want new ways to have fun together.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">How Cuddles helps</div>
+      <h2>A little piece of you, on their phone all day</h2>
+      <p>Cuddles lives on the home and lock screen, so your partner sees you every time they pick up their phone.</p>
+    </div>
+
+    <div class="feature">
+      <div class="fimg"><img src="img/shot2.webp" alt="Doodle widget with a handwritten love note" loading="lazy" width="560" height="906"></div>
+      <div class="ftext">
+        <div class="eyebrow">Doodles</div>
+        <h3>Draw it. It shows up on their home screen.</h3>
+        <p>Scribble a heart, a love note or an inside joke. It appears on your partner's widget in seconds, no app to open.</p>
+        <ul class="ticks"><li>Send drawings and photos to their widget</li><li>Leave little notes they'll find all day</li><li>Send a "miss you" in one tap</li></ul>
+      </div>
+    </div>
+
+    <div class="feature flip">
+      <div class="fimg"><img src="img/shot3.webp" alt="Lock screen widgets: distance apart, days together, partner sleeping status" loading="lazy" width="560" height="906"></div>
+      <div class="ftext">
+        <div class="eyebrow">Widgets</div>
+        <h3>Count every day you've been together</h3>
+        <p>Pretty widgets for your home and lock screen: days together, your next anniversary, how far apart you are, and how your partner is doing.</p>
+        <ul class="ticks"><li>Days together and anniversary countdown</li><li>Distance apart on a shared map</li><li>Steps, sleep, mood jar and core memory widgets</li></ul>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div class="fimg"><img src="img/shot4.webp" alt="Games screen with Would You Rather, Draw & Guess, Truth or Dare and more" loading="lazy" width="560" height="906"></div>
+      <div class="ftext">
+        <div class="eyebrow">Games</div>
+        <h3>Date night, from anywhere</h3>
+        <p>Turn-based games you can play together live or on your own time. Perfect for long-distance couples and lazy Sunday mornings alike.</p>
+        <ul class="ticks"><li>Would You Rather, Truth or Dare, Couple Quiz</li><li>Draw &amp; Guess, Word Duel, Tic Tac Toe</li><li>Chess, checkers and Connect 4</li></ul>
+      </div>
+    </div>
+
+    <div class="feature flip">
+      <div class="fimg"><img src="img/shot5.webp" alt="Partner status widget showing battery and activity" loading="lazy" width="560" height="906"></div>
+      <div class="ftext">
+        <div class="eyebrow">Stay in sync</div>
+        <h3>Know how they're doing, without asking</h3>
+        <p>See when your partner was last active, their battery, and whether they're sleeping or on a coffee break, so you know when to reach out.</p>
+        <ul class="ticks"><li>Last active and battery status</li><li>Steps and sleep (with permission)</li><li>A daily question you both answer before peeking</li></ul>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div class="fimg"><img src="img/shot6.webp" alt="Cuddles the virtual puppy you raise together" loading="lazy" width="560" height="906"></div>
+      <div class="ftext">
+        <div class="eyebrow">Your shared pet</div>
+        <h3>Raise Cuddles, together</h3>
+        <p>Feed, bathe and play with your puppy. When your partner gives Cuddles a treat, you'll see it. It's a tiny shared ritual that keeps you both checking in.</p>
+        <ul class="ticks"><li>Level up your pet as a team</li><li>See what your partner did</li><li>Keep love, food and fun bars full</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="more">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">And so much more</div>
+      <h2>Everything you need to feel together</h2>
+    </div>
+    <div class="chips">
+      <div class="chip"><div class="em">💬</div><b>Daily question</b><span>Answer first, then see theirs.</span></div>
+      <div class="chip"><div class="em">🗺️</div><b>Shared map</b><span>See the miles between you shrink.</span></div>
+      <div class="chip"><div class="em">🔥</div><b>Question packs</b><span>Hot Questions, After Hours, What If? and more.</span></div>
+      <div class="chip"><div class="em">🎨</div><b>Your colors</b><span>Make the app look like you two.</span></div>
+      <div class="chip"><div class="em">⚡</div><b>Live Activity</b><span>Moments right on your lock screen.</span></div>
+      <div class="chip"><div class="em">🖼️</div><b>Photo widget</b><span>Your favorite photo, always there.</span></div>
+      <div class="chip"><div class="em">🫶</div><b>Little acts of love</b><span>Ideas to make their day.</span></div>
+      <div class="chip"><div class="em">🌍</div><b>5 languages</b><span>English, Español, Français, Deutsch, Română.</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">Get started in a minute</div>
+      <h2>Three steps to closer</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Download Cuddles</h3><p>Free on iPhone and Android. You can pair across both.</p></div>
+      <div class="step"><h3>Pair with your partner</h3><p>Send them your invite code and you're connected.</p></div>
+      <div class="step"><h3>Add your widgets</h3><p>Put Cuddles on your home screen and send your first doodle.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">★★★★★ 5.0 on the App Store</div>
+      <h2>Couples love it</h2>
+    </div>
+    <div class="revs">
+      <div class="rev"><span class="stars">★★★★★</span><h3>A cute little way to feel closer</h3><p>"Cuddles makes the little things in a relationship more fun."</p><div class="who">Anna_lou101 · App Store</div></div>
+      <div class="rev"><span class="stars">★★★★★</span><h3>So worth it</h3><p>Brought the spark back into a long-distance relationship.</p><div class="who">Stacy LDR · App Store</div></div>
+      <div class="rev"><span class="stars">★★★★★</span><h3>I never leave reviews but…</h3><p>A couple who now uses Cuddles together every single day.</p><div class="who">miiawang · App Store</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">Pricing</div>
+      <h2>Free to start. One Premium for both of you.</h2>
+      <p>One purchase unlocks Premium for you <b>and</b> your partner.</p>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <h3>Free</h3>
+        <div class="price">$0</div>
+        <div class="sub">forever</div>
+        <ul><li>Pair with your partner</li><li>Daily question</li><li>Free question packs</li><li>Try iPhone or Android</li></ul>
+        <a class="btn dl" href="#download">Download free</a>
+      </div>
+      <div class="plan hot">
+        <span class="tag">7-day free trial</span>
+        <h3>Premium</h3>
+        <div class="price">$34.99<span style="font-size:1rem;font-family:Nunito"> / year</span></div>
+        <div class="sub">or $4.99/week · $29.99 lifetime</div>
+        <ul><li>Doodles, photos &amp; all widgets</li><li>All mini games</li><li>Your shared pet</li><li>All bonus question packs</li><li>Unlocks for both partners</li></ul>
+        <a class="btn dl" href="#download">Start free trial</a>
+      </div>
+    </div>
+    <p class="fine">Free trial for eligible new customers on the yearly plan. Subscriptions renew automatically unless cancelled at least 24 hours before the period ends. Prices in USD and may vary by region.</p>
+  </div>
+</section>
+
+<section class="more" id="faq">
+  <div class="wrap">
+    <div class="center"><div class="eyebrow">FAQ</div><h2>Questions, answered</h2></div>
+    <div class="faq">
+      <details open><summary>Does my partner need the same phone?</summary><p>No. Cuddles works on iPhone and Android, and you can pair across both.</p></details>
+      <details><summary>Is Cuddles free?</summary><p>Yes, Cuddles is free to download and pair. Premium unlocks doodles, photos, the widgets, all mini games, the shared pet and the bonus question packs, with a 7-day free trial on the yearly plan.</p></details>
+      <details><summary>Do we both have to pay for Premium?</summary><p>No. One purchase unlocks Premium for both partners.</p></details>
+      <details><summary>Is it good for long-distance relationships?</summary><p>That's what it's made for: a shared map with your distance apart, turn-based games you can play across time zones, and doodles that land on their home screen.</p></details>
+      <details><summary>What about my privacy?</summary><p>Only your paired partner sees what you share. Health data like steps and sleep is read-only and only with your permission. Read our <a href="https://app.notion.com/p/Cuddles-Privacy-Policy-424264b5513880b1a25ffaf8d23e66e0">privacy policy</a>.</p></details>
+      <details><summary>How do I cancel?</summary><p>Manage or cancel any time in your App Store or Google Play subscription settings.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <img class="m" src="img/cuddles-play-happy.webp" alt="" loading="lazy">
+    <h2>Be on their home screen tonight</h2>
+    <p>Download Cuddles free and send your first doodle in under a minute.</p>
+    <div class="ctas">
+      <a class="btn store" href="https://apps.apple.com/app/cuddles-couple-games-widget/id6840021019" data-store="ios"><svg viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.9-3-.8-1.6 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.7zM14.2 5.6c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+      <a class="btn store" href="https://play.google.com/store/apps/details?id=com.aireducation.cuddles" data-store="android"><svg viewBox="0 0 24 24"><path d="M3.6 2.3c-.3.3-.4.7-.4 1.2v17c0 .5.1.9.4 1.2l9.5-9.7-9.5-9.7zm10.6 10.8 2.8 2.8-11.6 6.6c-.4.2-.8.3-1.1.2l9.9-9.6zm0-2.2L4.3 1.3c.3-.1.7 0 1.1.2L17 8.1l-2.8 2.8zm4.1-1.9 3 1.7c.9.5.9 1.9 0 2.4l-3 1.7-3-3 3-2.8z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Air Education LLC · Cuddles</span>
+    <span>
+      <a href="https://app.notion.com/p/Cuddles-Privacy-Policy-424264b5513880b1a25ffaf8d23e66e0">Privacy</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a>
+      <a href="mailto:gerardojrb.ruiz@gmail.com">Support</a>
+    </span>
+  </div>
+</footer>
+
+<a class="btn pink mcta dl" href="#download">Get Cuddles free</a>
+
+<script>
+// Send each visitor to their own store: the generic CTAs go straight to the right app store on phones.
+(function(){
+  var ua=navigator.userAgent, ios=/iPhone|iPad|iPod/.test(ua)||(/Mac/.test(ua)&&'ontouchend' in document), and=/Android/.test(ua);
+  var url=ios?'https://apps.apple.com/app/cuddles-couple-games-widget/id6840021019':and?'https://play.google.com/store/apps/details?id=com.aireducation.cuddles':null;
+  if(url) document.querySelectorAll('a.dl').forEach(function(a){a.href=url});
+  if(ios) document.querySelectorAll('[data-store=android]').forEach(function(a){a.parentNode.appendChild(a)});
+  if(and) document.querySelectorAll('[data-store=ios]').forEach(function(a){a.parentNode.appendChild(a)});
+})();
+</script>
+</body>
+</html>
